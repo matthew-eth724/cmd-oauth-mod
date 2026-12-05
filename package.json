@@ -1,0 +1,28 @@
+{
+  "name": "cmd-oauth-mod",
+  "version": "1.0.0",
+  "description": "Log in to any OAuth-protected MCP server from a phone or another device, then paste the redirect back to finish. No browser needed on the machine running Command Code.",
+  "keywords": [
+    "cmd-mod",
+    "cmd-mod-tool",
+    "cmd-mod-command",
+    "mcp",
+    "oauth",
+    "commandcode"
+  ],
+  "license": "MIT",
+  "author": "matthew",
+  "commandcode": {
+    "mods": [
+      "./src/mcp-login.ts"
+    ]
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
